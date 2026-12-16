@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+coverage/
+frontend/next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Generated runtime data (keep checked-in demo fixtures)
+**/history_log.csv
+**/human_review_queue.csv
+**/human_review_queue.tmp
+**/latest_batch.json
+**/latest_batch.tmp
+# Legacy runtime filenames from earlier versions
+data/history.csv
+data/review_queue.csv
